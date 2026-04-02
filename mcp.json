@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/mcp",
+  "servers": {
+    "qr-ecocupon": {
+      "command": "node",
+      "args": ["./mcp-server.js"],
+      "cwd": "/Users/mac/dev/2026/qr.ecocupon.cl",
+      "env": {
+        "NEXT_PUBLIC_SUPABASE_URL": "https://rjfcmmzjlguiititkmyh.supabase.co"
+      }
+    }
+  }
+}
